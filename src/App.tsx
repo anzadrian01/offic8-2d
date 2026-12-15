@@ -89,7 +89,7 @@ export default function App() {
     <header className="topbar">
       <div className="brand"><div className="brand-mark">8</div><div><strong>OFFIC8 <span>2D</span></strong><small>CHARACTER STUDIO</small></div></div>
       <div className="project-title"><input value={projectName} onChange={e => setProjectName(e.target.value)} aria-label="Project name" /><span className="saved-dot" /> <small>LOCAL PROJECT</small></div>
-      <div className="top-actions"><button className="icon-btn" title="Help"><CircleHelp size={17}/></button><button className="icon-btn" title="Settings"><Settings2 size={17}/></button><button className="save-btn" onClick={exportProject}><Save size={15}/> Export Project</button></div>
+      <div className="top-actions"><button className="icon-btn" title="Help"><CircleHelp size={17}/></button><button className="icon-btn" title="Settings"><Settings2 size={17}/></button><button className="save-btn" onClick={exportProject}><Save size={15}/> Export Manifest</button></div>
     </header>
     <div className="workspace">
       <aside className="sidebar left">
@@ -99,7 +99,7 @@ export default function App() {
       </aside>
       <main className="stage-column">
         <div className="stage-toolbar"><div><span className="live-dot"/> LIVE PREVIEW <span className="muted">/ {activeTab.toUpperCase()}</span></div><div className="stage-tools"><button className="tool-btn" onClick={() => setPlaying(!playing)}>{playing ? "Pause" : <><Play size={13}/> Play</>}</button><button className="tool-btn"><Monitor size={14}/> Stage</button></div></div>
-        <div className="stage-wrap"><div className="stage-grid"/><div className="stage-label">CHARACTER VIEWPORT <span>WEBGL / CANVAS</span></div><CharacterStage layers={layers} playing={playing}/><div className="stage-hint">Drag assets into the workspace · Transparent PNG recommended</div></div>
+        <div className="stage-wrap"><div className="stage-grid"/><div className="stage-label">CHARACTER VIEWPORT <span>WEBGL / CANVAS</span></div><CharacterStage layers={layers} playing={playing}/><div className="stage-hint">Import transparent PNG layers to preview your character</div></div>
         <div className="transport"><button className="round-play" onClick={() => setPlaying(!playing)}>{playing ? "Ⅱ" : "▶"}</button><div className="timeline"><div className="timeline-track"><span/></div><div className="timeline-labels"><span>00:00</span><span>IDLE LOOP</span><span>00:05</span></div></div><span className="fps">60 FPS TARGET</span></div>
       </main>
       <aside className="sidebar right">
