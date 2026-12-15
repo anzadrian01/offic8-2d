@@ -9,7 +9,7 @@ A standalone, local-first 2D character workspace in the OFFIC8 family. This repo
 - Windows NSIS installer configuration
 - GitHub Actions workflow for Windows installer artifacts and tagged releases
 - Local image-layer import and animated stage preview
-- JSON project metadata export
+- JSON character manifest export (metadata only; image bundling and project reload are not implemented yet)
 
 ## Development
 
@@ -42,7 +42,7 @@ You can also run the **Windows Installer** GitHub Actions workflow manually from
 
 ## Direction
 
-The planned roadmap is layered character editing, rigging and deformation, expression/motion timelines, optional local face tracking, microphone-driven lip sync, transparent desktop pet mode, and portable project packaging.
+This is an early foundation, not a finished Live2D replacement. The current preview supports importing image layers and displaying a simple idle bob. Rigging/deformation, expression timelines, real MediaPipe face tracking, microphone-driven lip sync, transparent desktop pet mode, complete project save/load, and portable project packaging remain planned work.
 
 Core editing is designed to work locally. Camera and microphone features must be explicitly enabled by the user. No character images or recordings are uploaded by this starter application.
 
