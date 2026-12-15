@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Activity, AudioLines, Camera, ChevronDown, CircleHelp, Eye, FolderOpen, ImagePlus, Layers3, Mic, Monitor, Play, Plus, Save, Settings2, Sparkles, Trash2, Upload, WandSparkles } from "lucide-react";
+import { Activity, AudioLines, Camera, ChevronDown, CircleHelp, Eye, ImagePlus, Layers3, Mic, Monitor, Play, Save, Settings2, Sparkles, Trash2, Upload } from "lucide-react";
 
 type Layer = { id: string; name: string; url: string; visible: boolean; opacity: number };
 const uid = () => crypto.randomUUID();
